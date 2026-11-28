@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-28T03:02:27Z",
+  "at": "2026-11-28T19:26:00Z",
   "shorts": {
     "1-ai": {
       "video_id": "IdbU6d1ox0Q",
@@ -105,7 +105,7 @@
       "title": "Name the feeling: the tarantula experiment #shorts",
       "public": true,
       "publish_at": "2026-10-07T09:00:00Z",
-      "views": 3,
+      "views": 5,
       "likes": 0,
       "comments": 1
     },
@@ -775,6 +775,15 @@
       "likes": 0,
       "comments": 0
     },
+    "21-ai": {
+      "video_id": "1e2sHfzlzlI",
+      "title": "AI knows what people want. Not what you want #shorts",
+      "public": false,
+      "publish_at": "2026-11-28T23:00:00Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
     "21-highlight": {
       "video_id": "sW9FJJUKPY4",
       "title": "Envy made marathon runners set higher goals #shorts",
@@ -906,7 +915,7 @@
       "title": "Say it out loud: 3 phrases for ending your workday #shorts",
       "public": true,
       "publish_at": "2026-11-27T23:00:00Z",
-      "views": 19,
+      "views": 20,
       "likes": 0,
       "comments": 0
     },
@@ -931,7 +940,7 @@
     "25-culture": {
       "video_id": "9M6xv1uZauU",
       "title": "Perfectionism at work: Japan vs the US #shorts",
-      "public": false,
+      "public": true,
       "publish_at": "2026-11-28T13:00:00Z",
       "views": 0,
       "likes": 0,

@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-28 13:01 JST",
+  "at": "2026-11-29 12:07 JST",
   "audience": {
     "channel_id": "UCSaZaQp7Ao--E-UrkQ4RnXg",
     "new": []
@@ -10,11 +10,11 @@
     ],
     "channel_totals": {
       "subscribers": 7,
-      "subscribers_before": 5,
+      "subscribers_before": 7,
       "title": "Human Curriculum | Work Skills AI Can't Do",
-      "videos": 147,
-      "views": 2378,
-      "views_before": 1887
+      "videos": 157,
+      "views": 2674,
+      "views_before": 2378
     },
     "episode_stats": {
       "1": {
@@ -1237,6 +1237,14 @@
         "episode": 21,
         "episode_public": true,
         "episode_title": "Envy as Information",
+        "short": "21-ai",
+        "studio_link": "https://studio.youtube.com/video/1e2sHfzlzlI/edit",
+        "uploaded_at": "2026-11-28T19:25:59+00:00"
+      },
+      {
+        "episode": 21,
+        "episode_public": true,
+        "episode_title": "Envy as Information",
         "short": "21-highlight",
         "studio_link": "https://studio.youtube.com/video/sW9FJJUKPY4/edit",
         "uploaded_at": "2026-10-11T17:20:25+00:00"
@@ -1381,6 +1389,14 @@
         "episode": 25,
         "episode_public": true,
         "episode_title": "Perfectionism vs. Good Enough",
+        "short": "25-lab",
+        "studio_link": "https://studio.youtube.com/video/mAsszgOaUX8/edit",
+        "uploaded_at": "2026-11-29T01:48:08+00:00"
+      },
+      {
+        "episode": 25,
+        "episode_public": true,
+        "episode_title": "Perfectionism vs. Good Enough",
         "short": "25-story",
         "studio_link": "https://studio.youtube.com/video/h-o6YqDiC9o/edit",
         "uploaded_at": "2026-10-15T16:10:41+00:00"
@@ -1514,7 +1530,7 @@
         "uploaded_at": "2026-10-21T16:37:41+00:00"
       }
     ],
-    "report_at": "11/22 08:51 JST",
+    "report_at": "11/29 08:55 JST",
     "short_stats": {
       "1-ai": {
         "comments": 1,
@@ -2047,6 +2063,15 @@
         "video_id": "Izy88aJKsQA",
         "views": 19
       },
+      "21-ai": {
+        "comments": 0,
+        "likes": 0,
+        "public": true,
+        "publish_at": "2026-11-28T23:00:00Z",
+        "title": "AI knows what people want. Not what you want #shorts",
+        "video_id": "1e2sHfzlzlI",
+        "views": 0
+      },
       "21-culture": {
         "comments": 0,
         "likes": 0,
@@ -2180,7 +2205,7 @@
         "publish_at": "2026-11-27T23:00:00Z",
         "title": "Say it out loud: 3 phrases for ending your workday #shorts",
         "video_id": "MmPEq7Xkmro",
-        "views": 19
+        "views": 20
       },
       "24-story": {
         "comments": 0,
@@ -2194,7 +2219,7 @@
       "25-culture": {
         "comments": 0,
         "likes": 0,
-        "public": false,
+        "public": true,
         "publish_at": "2026-11-28T13:00:00Z",
         "title": "Perfectionism at work: Japan vs the US #shorts",
         "video_id": "9M6xv1uZauU",
@@ -2208,6 +2233,15 @@
         "title": "Does perfectionism make you better at work? #shorts",
         "video_id": "bwSsHwDcywU",
         "views": 5
+      },
+      "25-lab": {
+        "comments": 0,
+        "likes": 0,
+        "public": false,
+        "publish_at": "2026-11-29T13:00:00Z",
+        "title": "Say it out loud: 3 phrases for sending work that's good enough #shorts",
+        "video_id": "mAsszgOaUX8",
+        "views": 0
       },
       "25-story": {
         "comments": 0,
@@ -2423,7 +2457,7 @@
         "publish_at": "2026-10-07T09:00:00Z",
         "title": "Name the feeling: the tarantula experiment #shorts",
         "video_id": "CqDJmBWR1UY",
-        "views": 3
+        "views": 5
       },
       "4-story": {
         "comments": 1,
@@ -2607,17 +2641,17 @@
       }
     },
     "shorts": {
-      "public": 121,
+      "public": 123,
       "scheduled": [
         {
-          "publish_at": "11/28 22:00 JST",
-          "short": "25-culture",
+          "publish_at": "11/29 22:00 JST",
+          "short": "25-lab",
           "state": "scheduled"
         }
       ]
     },
     "show": "Human Curriculum",
-    "stats_at": "11/28 12:02 JST",
+    "stats_at": "11/29 10:48 JST",
     "thumbnail_references": [
       "https://github.com/risakwmr/claude/blob/episodes/episodes/ep14_thumbnail.png",
       "https://github.com/risakwmr/claude/blob/episodes/episodes/ep18_thumbnail.png"
@@ -2643,8 +2677,8 @@
         },
         "episode": 34,
         "file": "episodes/ep34_thumbnail.png",
-        "hours_left": 8,
-        "needed_by": "11/28 21:00 JST",
+        "hours_left": 9,
+        "needed_by": "11/29 21:00 JST",
         "title": "Asking Clarifying Questions",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2669,8 +2703,8 @@
         },
         "episode": 35,
         "file": "episodes/ep35_thumbnail.png",
-        "hours_left": 20,
-        "needed_by": "11/29 09:00 JST",
+        "hours_left": 21,
+        "needed_by": "11/30 09:00 JST",
         "title": "Interrupting Politely",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2694,8 +2728,8 @@
         },
         "episode": 36,
         "file": "episodes/ep36_thumbnail.png",
-        "hours_left": 32,
-        "needed_by": "11/29 21:00 JST",
+        "hours_left": 33,
+        "needed_by": "11/30 21:00 JST",
         "title": "Listen, Summarize, Then Speak",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2719,8 +2753,8 @@
         },
         "episode": 37,
         "file": "episodes/ep37_thumbnail.png",
-        "hours_left": 44,
-        "needed_by": "11/30 09:00 JST",
+        "hours_left": 45,
+        "needed_by": "12/01 09:00 JST",
         "title": "Retell in 30 Seconds",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2745,8 +2779,8 @@
         },
         "episode": 38,
         "file": "episodes/ep38_thumbnail.png",
-        "hours_left": 56,
-        "needed_by": "11/30 21:00 JST",
+        "hours_left": 57,
+        "needed_by": "12/01 21:00 JST",
         "title": "Speaking Before You Feel Ready",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2770,8 +2804,8 @@
         },
         "episode": 39,
         "file": "episodes/ep39_thumbnail.png",
-        "hours_left": 68,
-        "needed_by": "12/01 09:00 JST",
+        "hours_left": 69,
+        "needed_by": "12/02 09:00 JST",
         "title": "Presenting with a Story",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2795,8 +2829,8 @@
         },
         "episode": 40,
         "file": "episodes/ep40_thumbnail.png",
-        "hours_left": 80,
-        "needed_by": "12/01 21:00 JST",
+        "hours_left": 81,
+        "needed_by": "12/02 21:00 JST",
         "title": "Pushing Back on Deadlines",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2821,8 +2855,8 @@
         },
         "episode": 41,
         "file": "episodes/ep41_thumbnail.png",
-        "hours_left": 92,
-        "needed_by": "12/02 09:00 JST",
+        "hours_left": 93,
+        "needed_by": "12/03 09:00 JST",
         "title": "Saying \"I Don't Know\"",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2847,8 +2881,8 @@
         },
         "episode": 42,
         "file": "episodes/ep42_thumbnail.png",
-        "hours_left": 104,
-        "needed_by": "12/02 21:00 JST",
+        "hours_left": 105,
+        "needed_by": "12/03 21:00 JST",
         "title": "Running a Short Meeting",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       },
@@ -2873,8 +2907,8 @@
         },
         "episode": 43,
         "file": "episodes/ep43_thumbnail.png",
-        "hours_left": 116,
-        "needed_by": "12/03 09:00 JST",
+        "hours_left": 117,
+        "needed_by": "12/04 09:00 JST",
         "title": "Learning from Your Own Recording",
         "upload_link": "https://github.com/risakwmr/claude/upload/episodes/episodes"
       }
@@ -2898,6 +2932,38 @@
     "runs": [
       {
         "result": "success",
+        "started": "11/29 10:46 JST",
+        "status": "completed",
+        "trigger": "schedule",
+        "url": "https://github.com/risakwmr/claude/actions/runs/46212747155",
+        "workflow": "Make and upload episodes"
+      },
+      {
+        "result": "success",
+        "started": "11/29 08:55 JST",
+        "status": "completed",
+        "trigger": "workflow_dispatch",
+        "url": "https://github.com/risakwmr/claude/actions/runs/46203885899",
+        "workflow": "Make and upload episodes"
+      },
+      {
+        "result": "success",
+        "started": "11/29 04:24 JST",
+        "status": "completed",
+        "trigger": "schedule",
+        "url": "https://github.com/risakwmr/claude/actions/runs/46181026408",
+        "workflow": "Make and upload episodes"
+      },
+      {
+        "result": "success",
+        "started": "11/28 18:05 JST",
+        "status": "completed",
+        "trigger": "schedule",
+        "url": "https://github.com/risakwmr/claude/actions/runs/46128853379",
+        "workflow": "Make Instagram Reels"
+      },
+      {
+        "result": "success",
         "started": "11/28 12:01 JST",
         "status": "completed",
         "trigger": "schedule",
@@ -2910,30 +2976,6 @@
         "status": "completed",
         "trigger": "schedule",
         "url": "https://github.com/risakwmr/claude/actions/runs/46064144072",
-        "workflow": "Make and upload episodes"
-      },
-      {
-        "result": "success",
-        "started": "11/27 18:52 JST",
-        "status": "completed",
-        "trigger": "schedule",
-        "url": "https://github.com/risakwmr/claude/actions/runs/45977394690",
-        "workflow": "Make Instagram Reels"
-      },
-      {
-        "result": "success",
-        "started": "11/27 12:24 JST",
-        "status": "completed",
-        "trigger": "schedule",
-        "url": "https://github.com/risakwmr/claude/actions/runs/45934009336",
-        "workflow": "Make and upload episodes"
-      },
-      {
-        "result": "success",
-        "started": "11/27 05:45 JST",
-        "status": "completed",
-        "trigger": "schedule",
-        "url": "https://github.com/risakwmr/claude/actions/runs/45893355406",
         "workflow": "Make and upload episodes"
       }
     ]

@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-28T19:26:00Z",
+  "at": "2026-11-29T01:48:09Z",
   "shorts": {
     "1-ai": {
       "video_id": "IdbU6d1ox0Q",
@@ -778,7 +778,7 @@
     "21-ai": {
       "video_id": "1e2sHfzlzlI",
       "title": "AI knows what people want. Not what you want #shorts",
-      "public": false,
+      "public": true,
       "publish_at": "2026-11-28T23:00:00Z",
       "views": 0,
       "likes": 0,
@@ -942,6 +942,15 @@
       "title": "Perfectionism at work: Japan vs the US #shorts",
       "public": true,
       "publish_at": "2026-11-28T13:00:00Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
+    "25-lab": {
+      "video_id": "mAsszgOaUX8",
+      "title": "Say it out loud: 3 phrases for sending work that's good enough #shorts",
+      "public": false,
+      "publish_at": "2026-11-29T13:00:00Z",
       "views": 0,
       "likes": 0,
       "comments": 0

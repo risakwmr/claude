@@ -1,5 +1,5 @@
 {
-  "at": "2026-11-29T19:47:23Z",
+  "at": "2026-11-30T02:22:53Z",
   "shorts": {
     "1-ai": {
       "video_id": "IdbU6d1ox0Q",
@@ -820,6 +820,15 @@
       "likes": 1,
       "comments": 0
     },
+    "22-ai": {
+      "video_id": "rKNZb5f8mJ8",
+      "title": "Why AI can't fix your impostor feelings #shorts",
+      "public": false,
+      "publish_at": "2026-11-30T13:00:00Z",
+      "views": 0,
+      "likes": 0,
+      "comments": 0
+    },
     "22-highlight": {
       "video_id": "yqbKWnn3KqE",
       "title": "The surprising upside of impostor thoughts at work #shorts",
@@ -976,7 +985,7 @@
     "26-culture": {
       "video_id": "DvC0Oi_ruXk",
       "title": "Self-compassion at work: Japan vs the US #shorts",
-      "public": false,
+      "public": true,
       "publish_at": "2026-11-29T23:00:00Z",
       "views": 0,
       "likes": 0,

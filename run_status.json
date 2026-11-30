@@ -68,7 +68,7 @@
     "result": "ok"
   },
   "channel": {
-    "at": "2026-11-29T19:46:37Z",
+    "at": "2026-11-30T02:22:10Z",
     "result": "Human Curriculum | Work Skills AI Can't Do (UCSaZaQp7Ao--E-UrkQ4RnXg)"
   },
   "captions:hj8EgYR2ORo": {
@@ -1626,5 +1626,9 @@
   "short:26-culture": {
     "at": "2026-11-29T19:47:22Z",
     "result": "ok DvC0Oi_ruXk"
+  },
+  "short:22-ai": {
+    "at": "2026-11-30T02:22:53Z",
+    "result": "ok rKNZb5f8mJ8"
   }
 }

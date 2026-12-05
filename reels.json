@@ -271,5 +271,12 @@
     "due_at": "2026-12-04T11:00:00.000Z",
     "video_url": "https://cdn.jsdelivr.net/gh/risakwmr/claude@reels-media/ep11_reel_highlight.mp4",
     "created_at": "2026-12-04T03:02:27Z"
+  },
+  "11-ai": {
+    "buffer_post_id": "6b137ec4a9e9f3efc0f73b47",
+    "status": "scheduled",
+    "due_at": "2026-12-05T11:00:00.000Z",
+    "video_url": "https://cdn.jsdelivr.net/gh/risakwmr/claude@reels-media/ep11_reel_ai.mp4",
+    "created_at": "2026-12-05T03:02:29Z"
   }
 }

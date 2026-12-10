@@ -299,5 +299,12 @@
     "due_at": "2026-12-09T11:00:00.000Z",
     "video_url": "https://cdn.jsdelivr.net/gh/risakwmr/claude@reels-media/ep12_reel_highlight.mp4",
     "created_at": "2026-12-09T03:01:41Z"
+  },
+  "12-lab": {
+    "buffer_post_id": "6b1a15f1033b52d9fd76475b",
+    "status": "scheduled",
+    "due_at": "2026-12-10T11:00:00.000Z",
+    "video_url": "https://cdn.jsdelivr.net/gh/risakwmr/claude@reels-media/ep12_reel_lab.mp4",
+    "created_at": "2026-12-10T03:01:05Z"
   }
 }

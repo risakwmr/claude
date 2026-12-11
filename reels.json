@@ -306,5 +306,12 @@
     "due_at": "2026-12-10T11:00:00.000Z",
     "video_url": "https://cdn.jsdelivr.net/gh/risakwmr/claude@reels-media/ep12_reel_lab.mp4",
     "created_at": "2026-12-10T03:01:05Z"
+  },
+  "12-ai": {
+    "buffer_post_id": "6b1b67959b8eb9c2dd0e4667",
+    "status": "scheduled",
+    "due_at": "2026-12-11T11:00:00.000Z",
+    "video_url": "https://cdn.jsdelivr.net/gh/risakwmr/claude@reels-media/ep12_reel_ai.mp4",
+    "created_at": "2026-12-11T03:01:41Z"
   }
 }

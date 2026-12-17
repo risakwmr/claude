@@ -4,8 +4,7 @@ Episodes go public one at a time, in order, once a day at 09:00 Japan time. Each
 episode takes the first slot after the last one already scheduled in published.json.
 
 python src/slot.py          prints a UTC time like 2026-10-08T03:00:00Z,
-                            "wait" when the next slot is more than 6 hours away (queue is full),
-                            or "now" when this run is too late for its slot.
+                            "wait" when the next slot is more than 6 hours away.
 python src/slot.py --force  always prints the next free slot time.
 """
 import json
@@ -61,10 +60,10 @@ def next_free(now, published, skip=()):
 def decide(now=None, published=None, force=False):
     now = now or datetime.now(timezone.utc)
     published = load_published() if published is None else published
-    slot, from_queue = next_free(now, published)
+    slot, _ = next_free(now, published)
     if force or slot - now <= LEAD:
         return fmt(slot)
-    return "wait" if from_queue else "now"
+    return "wait"
 
 
 if __name__ == "__main__":
